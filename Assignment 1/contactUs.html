@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/contactUs.css">
+</head>
+<body>
+    <div class="grid-layout">
+        <header class="header">
+            <nav class="menu">
+                <input type="checkbox" id="menu__button" class="menu__checkbox">
+                <label for="menu__button" class="menu__button">
+                    <img src="Images/menu__icon.png" alt="Menu" class="menu__icon">
+                </label>
+                <div class="menu__items">
+                    <div class="menu__item"><a href="index.html">Home</a></div>
+                    <div class="menu__item"><a href="about.html">About</a></div>
+                    <div class="menu__item"><a href="contactUs.html" class="active">Contact us</a></div>
+                </div>
+            </nav>
+            <img src="Images/DMS_Main.png" alt="Diversified Maintenance Solutions">
+        </header>
+        <div class="side-bar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contactUs.html" class="active">Contact us</a>
+        </div>
+        <main class="main-body">
+            <div class="contact-form">
+                <div class="contact-form__info">
+                    <h1>Contact Us</h1>
+                    <div class="p-style">
+                        <p>
+                            Thank you for your interest in Diversified Maintenance Solutions PTY LTD. 
+                            We value your inquiries, feedback, and comments. 
+                            Please use the following contact information to reach out to us.
+                        </p>
+                        <p>Providing services throughout WA</p>
+                        <p>Phone:</p>
+                        <p>Main Office and Customer Support:</p> 
+                        <p>0435 536 536</p>
+                        <p>Email:</p>
+                        <div>
+                            <p><a href="mailto:info@diversifiedmaintenancesolutions.com" class="contact_header">General Inquiries</a></p>
+                            <p><a href="mailto:service@diversifiedmaintenancesolutions.com" class="contact_header">Contact Service</a></p>
+                            <a href="mailto:sales@diversifiedmaintenancesolutions.com" class="contact_header">Contact Sales</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form__wrapper">
+                    <form action="mailto:someone@outlook.com" method="post" enctype="text/plain">
+                            <div class="contact-form__input">
+                                <label for="name">Name:</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your name..">
+                            </div>
+                            <div class="contact-form__input">
+                                <label for="number">Number:</label>
+                                <input type="text" name="number" id="number" placeholder="Enter your number..">
+                            </div>
+                            <div class="contact-form__input">
+                                <label for="email">Email:</label>
+                                <input type="text" name="email" id="email"  placeholder="Enter your email.." required>
+                            </div>
+                            <div class="contact-form__input">
+                                <textarea name="message" id="message" placeholder="Enter your message.." required></textarea>
+                            </div>
+                            <div class="contact-form__input">
+                                <button type="submit">Submit</button>
+                            </div>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">&copy; Callum Jones 2025</footer>
+    </div>
+</body>
+</html>
